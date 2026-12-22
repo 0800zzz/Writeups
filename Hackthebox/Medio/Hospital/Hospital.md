@@ -1,4 +1,4 @@
-# Hospital - TryHackMe Walkthrough
+# Hospital - Hack The Box
 
 **IP:** 10.10.11.241  
 **Dominio:** hospital.htb
@@ -91,7 +91,7 @@ rpcclient -U 'drwilliams%passwd' 10.10.11.241 -c 'enumdomusers'
 
 ---
 
-## 7. Kerberoasting / SPNs
+## 7. AS-REP Roasting
 ```bash
 impacket-GetNPUsers hospital.htb/ -no-pass -usersfile users.txt
 ```

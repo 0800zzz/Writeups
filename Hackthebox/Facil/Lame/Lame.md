@@ -1,4 +1,4 @@
-# Lame - TryHackMe
+# Lame - Hack The Box
 
 **IP:** 10.10.10.3
 

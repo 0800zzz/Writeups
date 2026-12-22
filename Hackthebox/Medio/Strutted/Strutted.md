@@ -1,4 +1,4 @@
-# Strutted - TryHackMe
+# Strutted - Hack The Box
 
 **IP:** 10.10.11.59
 

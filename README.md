@@ -7,6 +7,12 @@ Cada writeup documenta las etapas clave: *enumeración, explotación, post-explo
 
 ## 📂 Estructura del repositorio
 
+```
+Hackthebox/<dificultad>/<máquina>/
+Tryhackme/<dificultad>/<máquina>/
+```
+
+Dificultades: Facil, Medio, Dificil, Insane.
 
 ---
 
@@ -15,7 +21,7 @@ Cada writeup documenta las etapas clave: *enumeración, explotación, post-explo
 | Plataforma  | Máquina     | Técnicas clave |
 |-------------|-------------|----------------|
 | TryHackMe   | Internal    | Wordpress RCE, SSH tunneling, Jenkins privesc |
-| TryHackMe   | Hospital    | PHAR RCE, OverlayFS, CVE-2023-36664 |
+| HackTheBox  | Hospital    | PHAR RCE, OverlayFS, CVE-2023-36664 |
 | TryHackMe   | Relevant    | SMB enum, Webshell, PrintSpoofer |
 | HackTheBox  | Ellingson   | Python RCE, SUID binary exploit, ROP + pwntools |
 | HackTheBox  | Reddish     | Network pivoting, enumeración en Docker,	Port Forwarding , Rsync + cron (Job Injection) |

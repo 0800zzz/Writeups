@@ -33,7 +33,7 @@ cat utech.db.sqlite
 Credenciales obtenidas:
 - Usuario: `r00t`
 - Password: `n100906`
-- Hash: `f357a0c52799563c7c7b76c1e7543a32` (posiblemente MD5 → mrsheafy)
+- Hash: `f357a0c52799563c7c7b76c1e7543a32` (MD5 → n100906)
 
 Acceso SSH:
 ```
